@@ -23,7 +23,7 @@ quote = "1.0.37"
 serde = { version = "1.0.209", features = ["derive"], optional = true }
 serde_json = { version = "1.0.140", optional = true }
 syn = { version = "2.0.76", features = ["extra-traits"] }
-tiberius = { version = "0.12.3", features = [
+tiberius = { package = "tiberius-ng", version = "0.13", features = [
     "chrono",
     "rust_decimal",
     "time",
